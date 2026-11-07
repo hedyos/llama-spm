@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "llama",
-            url: "https://github.com/ggml-org/llama.cpp/releases/download/b10405/llama-b10405-xcframework.zip",
-            checksum: "bcbfbe3427c63a62ce1197cac78ce1a05218667a8acf0b26ce7e1c56a100b119"
+            url: "https://github.com/ggml-org/llama.cpp/releases/download/b11429/llama-b11429-xcframework.zip",
+            checksum: "e26a6a0a813f5760fe45834ce239d5b525e4e2442d4fd017221d9f0438383174"
         ),
     ]
 )
